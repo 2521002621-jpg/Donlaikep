@@ -1,5 +1,7 @@
 import streamlit as st
-
+from PIL import Image
+img = Image.open("hong.png")
+st.image(img, width=200)
 # Tiêu đề ứng dụng
 st.title("💰 Ứng dụng tính tiền gửi tiết kiệm_Hồng")
 
